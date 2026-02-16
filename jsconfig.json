@@ -1,0 +1,11 @@
+{
+    "compilerOptions": {
+      "target": "es6"
+    },
+    "include": [
+      "**/*.js",
+      "/Users/flo/.vscode/extensions/samplavigne.p5-vscode-1.2.16/p5types/global.d.ts",
+        "Users/flo/Code/ZHdK/TypeSynth/node_modules/webmidi/dist/esm/webmidi.esm.d.ts"
+        
+   ]
+  }
